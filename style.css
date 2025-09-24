@@ -1,0 +1,38 @@
+h1 {
+
+	color: Green;
+	text-align: center;
+
+}
+
+body {
+	background-color: #FF99FF;
+}
+
+h5 {
+	text-align: center;
+}
+
+p {
+	font-size: 21px;
+}
+
+div { 
+	display: flex;
+	background-color: #F5D7F2;
+	width: 1000px;
+	margin: 0 auto;
+	border-radius: 12px;
+	font-family: "Abadi", Arial, sans-serif;
+	padding: 20px;
+	
+}
+
+button {
+	display: block;
+	margin: 20px auto;
+	padding: 20px;
+	border-radius: 35px;
+	background-color: red;
+	cursor: pointer;
+}
